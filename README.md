@@ -19,6 +19,8 @@ Each app is a single `.exe` for Windows 10/11 (64-bit): download it and double-c
 
 ### [⬇ Download for Windows (version 0.1, build 31)](https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-31/SentioPI.Studio.Glove.0.1-31.exe)
 
+📄 [User guide (PDF)](https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-31/SentioPI.Studio.Glove.User.Guide.pdf)
+
 - **No driver needed.** The glove is a standard USB serial device, and Windows 10/11 sets it up by itself.
 - Plug each glove into its own USB port on the computer, or into a powered USB hub.
 - Older versions: [Releases](../../releases)
