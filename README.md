@@ -4,10 +4,9 @@ The desktop app for the Sentio tactile glove.
 
 ## Download
 
-Get the latest version from **[Releases](../../releases/latest)**:
+### [⬇ Download for Windows 10/11 (version 0.1, build 31)](https://github.com/SentioPI/Sentio.PI-Studio-Tactile-Glove/releases/download/v0.1/SentioPI.Studio.Glove.0.1-31.exe)
 
-- **Windows 10/11:** `SentioPI Studio Glove <version>.exe`, a single file with no installer. Double-click it to run.
-- **Ubuntu 22.04+:** `SentioStudioGlove.tar.gz`
+A single .exe with no installer: download it and double-click it. Older versions are in [Releases](../../releases).
 
 ## First run on Windows
 
