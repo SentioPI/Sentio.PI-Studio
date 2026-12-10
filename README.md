@@ -27,6 +27,8 @@ Nine force-sensing taxels on a live 3D pad.
 
 <a href="https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-32/SentioPI.Studio.Glove.0.1-32.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-v0.1%20build%2032-7E5D4A?style=for-the-badge&labelColor=6B4E3D" alt="Download v0.1 build 32"></a>
 
+🐧 [Linux build](https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-32/SentioPI.Studio.Glove.0.1-32.linux.tar.gz) (Ubuntu 22.04 or newer)
+
 📄 [User guide](https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-32/SentioPI.Studio.Glove.User.Guide.pdf) · 🔌 No driver needed
 
 </td>
@@ -37,5 +39,7 @@ Nine force-sensing taxels on a live 3D pad.
 1. Plug in your kit or glove.
 2. Download its app and double-click it. Windows 10/11, nothing to install.
 3. If Windows says *"Windows protected your PC"*, click **More info → Run anyway**.
+
+**Linux (glove):** unpack the `.tar.gz` and run `./SentioStudioGlove`. To reach the glove's USB port, run `sudo usermod -aG dialout $USER` once, then log out and back in.
 
 [Older versions](../../releases) · Support: [sentio-pi.com](https://sentio-pi.com)
