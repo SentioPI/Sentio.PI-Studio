@@ -25,9 +25,9 @@ Nine force-sensing taxels on a live 3D pad.
 ### Sensing Glove
 45 taxels on a 3D hand. One glove or a pair.
 
-<a href="https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-31/SentioPI.Studio.Glove.0.1-31.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-v0.1%20build%2031-7E5D4A?style=for-the-badge&labelColor=6B4E3D" alt="Download v0.1 build 31"></a>
+<a href="https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-32/SentioPI.Studio.Glove.0.1-32.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20for%20Windows-v0.1%20build%2032-7E5D4A?style=for-the-badge&labelColor=6B4E3D" alt="Download v0.1 build 32"></a>
 
-📄 [User guide](https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-31/SentioPI.Studio.Glove.User.Guide.pdf) · 🔌 No driver needed
+📄 [User guide](https://github.com/SentioPI/Sentio.PI-Studio/releases/download/glove-v0.1-32/SentioPI.Studio.Glove.User.Guide.pdf) · 🔌 No driver needed
 
 </td>
 </tr>
